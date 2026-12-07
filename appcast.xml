@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Notchglow</title>
+    <item>
+      <title>Version 0.5.0</title>
+      <pubDate>Mon, 07 Dec 2026 21:25:09 +0100</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Added system player support (all media sources)</li></ul>]]></description>
+      <enclosure url="https://github.com/chpatc/notchglow-releases/releases/download/v0.5.0/Notchglow-0.5.0.dmg" sparkle:edSignature="TA1DjJ7anmpI8afaOeo35BneXYuTW58/m6NmXaSvOjvLtTByBvY3XfsWdF4YQPt+NRavPKYtThC25entTJajCA==" length="3200208" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
