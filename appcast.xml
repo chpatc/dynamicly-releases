@@ -3,6 +3,15 @@
   <channel>
     <title>Notchglow</title>
     <item>
+      <title>Version 0.6.0</title>
+      <pubDate>Tue, 08 Dec 2026 16:15:29 +0100</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Show or hide the island&#x27;s pages and change their order (Settings → Pages)</li><li>Notifications from any app: Settings → Notifications → Add App …</li><li>Open the island with ⌃⌥N; ←/→ switch pages, ↩/⌫ answer Claude permission prompts</li><li>Shelf: AirDrop and Share below the files</li><li>Report a Problem … in the menu</li><li>Without a built-in notch, the island stays on the main display</li></ul>]]></description>
+      <enclosure url="https://github.com/chpatc/notchglow-releases/releases/download/v0.6.0/Notchglow-0.6.0.dmg" sparkle:edSignature="pjVPE3APd5oNu4/x9coS1zkeQmZzqiLK9YIS5jMZ3lqQ7RhoyfX0WmD+cZr9PqqbQqRj/2qg2IK+Pm9TqHfiCw==" length="3270411" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.5.0</title>
       <pubDate>Mon, 07 Dec 2026 21:25:09 +0100</pubDate>
       <sparkle:version>7</sparkle:version>
